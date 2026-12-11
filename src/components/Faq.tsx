@@ -9,23 +9,23 @@ interface FaqItem {
 const FAQ_DATA: FaqItem[] = [
   {
     question: "1. O que eu vou receber?",
-    answer: "Você recebe a Tabela de Preços de Mão de Obra 2026, a planilha de cálculo e todos os bônus inclusos na oferta diretamente no seu celular e computador."
+    answer: "Você recebe acesso imediato à Plataforma Digital (que funciona como um App direto no celular e no computador), com a Tabela Completa de Preços de Mão de Obra 2026, a Calculadora Automática e todos os 4 bônus exclusivos inclusos."
   },
   {
     question: "2. A tabela serve para quais serviços?",
-    answer: "A tabela foi criada para ajudar profissionais de construção e reformas a consultar valores de referência de mão de obra para diversos serviços do dia a dia da obra."
+    answer: "A plataforma traz mais de 80 serviços de construção civil e reformas: alvenaria, pisos, porcelanato, reboco, pintura, hidráulica, elétrica, telhados e muito mais."
   },
   {
-    question: "3. É difícil usar a planilha?",
-    answer: "Não. A planilha é muito simples de usar e foi pensada para facilitar os cálculos de forma rápida, mesmo para quem não tem nenhuma experiência avançada com planilhas."
+    question: "3. É difícil usar no celular?",
+    answer: "Não. A plataforma foi pensada para o uso rápido na obra: você abre no celular, escolhe o serviço e já vê o valor de referência na hora, sem precisar de computador ou programas complicados."
   },
   {
-    question: "4. Como vou receber o produto?",
-    answer: "O acesso é 100% digital. Você recebe o acesso imediatamente por e-mail e no celular logo após a confirmação do pagamento."
+    question: "4. Como vou receber o acesso?",
+    answer: "O acesso é 100% digital e imediato. Logo após a confirmação do pagamento de R$ 9,90, você recebe o link de acesso exclusivo direto no seu e-mail e no WhatsApp."
   },
   {
     question: "5. E se eu comprar e não gostar?",
-    answer: "Você tem 7 dias de garantia incondicional. Você pode testar todo o material e, caso não fique satisfeito, pode solicitar o reembolso total dentro desse prazo, conforme as condições da garantia."
+    answer: "Você tem 7 dias de garantia incondicional. Você pode acessar todo o conteúdo e, caso ache que não valeu a pena, basta pedir o reembolso com 1 clique."
   }
 ];
 

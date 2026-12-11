@@ -1,14 +1,32 @@
-import React from 'react';
-import { Check, CheckCircle2, Mail } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Check, CheckCircle2, MessageCircle } from 'lucide-react';
 import { APP_CONFIG } from '../config/appConfig';
+import { buildMergedCheckoutUrl, redirectToCheckout } from '../utils/tracking';
 import logoImg from '../assets/images/logo_obra_sem_misterio_1790654688837.jpg';
 
 export const SalesBlock: React.FC = () => {
   const { sales } = APP_CONFIG;
+  const [resolvedCheckoutUrl, setResolvedCheckoutUrl] = useState<string>(() =>
+    buildMergedCheckoutUrl(sales.checkoutUrl)
+  );
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      setResolvedCheckoutUrl(buildMergedCheckoutUrl(sales.checkoutUrl, window.location.search));
+    }
+  }, [sales.checkoutUrl]);
+
+  const handleCheckoutClick = () => {
+    if (typeof window !== 'undefined') {
+      const freshUrl = buildMergedCheckoutUrl(sales.checkoutUrl, window.location.search);
+      setResolvedCheckoutUrl(freshUrl);
+    }
+  };
 
   const items = [
-    'Tabela Completa com mais de 80 serviços de obra',
+    'Tabela com mais de 80 serviços de obra (Plataforma e App)',
     'Calculadora Automática de diárias e rendimento',
+    'Todos os 4 Bônus Exclusivos inclusos no pacote',
     'Modelo pronto de Contrato de Mão de Obra',
     'Modelo pronto de Recibo Profissional para cliente',
     'Planilha prática para usar no celular e computador',
@@ -41,16 +59,16 @@ export const SalesBlock: React.FC = () => {
 
           {/* Área de Preço com Rabisco de 147 em vermelho e 9,90 em verde destacado */}
           <div className="my-3 pb-1">
-            <div className="text-xs sm:text-sm font-semibold text-neutral-500">
+            <div className="text-sm sm:text-base font-semibold text-neutral-500">
               De{' '}
-              <span className="line-through text-red-500 font-extrabold decoration-red-500 decoration-[2.5px] text-sm sm:text-base">
+              <span className="line-through text-red-500 font-extrabold decoration-red-500 decoration-[2.5px] text-base sm:text-lg">
                 R$ 147,00
               </span>{' '}
               Por Apenas:
             </div>
 
             <div className="mt-1 flex items-center justify-center gap-1.5">
-              <span className="text-4xl sm:text-5xl font-black text-[#25D366] tracking-tight leading-none drop-shadow-xs">
+              <span className="text-5xl sm:text-6xl font-black text-[#25D366] tracking-tight leading-none drop-shadow-xs">
                 R$ 9,90
               </span>
             </div>
@@ -64,7 +82,7 @@ export const SalesBlock: React.FC = () => {
                 <div className="w-6 h-6 rounded-full border-2 border-[#25D366] bg-emerald-50/60 text-[#25D366] flex items-center justify-center shrink-0">
                   <Check className="w-3.5 h-3.5 stroke-[3]" />
                 </div>
-                <span className="text-[14.5px] sm:text-[15.5px] font-bold text-neutral-900 leading-snug">
+                <span className="text-[15px] sm:text-[16px] font-bold text-neutral-900 leading-snug">
                   {item}
                 </span>
               </div>
@@ -74,7 +92,8 @@ export const SalesBlock: React.FC = () => {
           {/* Botão no formato do botão de cima, no verde forte #25D366 */}
           <div className="pt-2">
             <a
-              href={sales.checkoutUrl}
+              href={resolvedCheckoutUrl}
+              onClick={handleCheckoutClick}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full min-h-[56px] py-3.5 px-4 bg-[#25D366] hover:bg-[#20ba5a] active:bg-[#1caa52] text-white font-black text-base sm:text-lg tracking-wide rounded-xl shadow-md animate-pulse-shadow transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-500/40 active:translate-y-0 flex items-center justify-center gap-2 cursor-pointer touch-manipulation uppercase text-center"
@@ -90,13 +109,14 @@ export const SalesBlock: React.FC = () => {
           </div>
         </div>
 
-        {/* BOX INFERIOR (Apenas E-mail conforme solicitado) */}
+        {/* BOX INFERIOR (WhatsApp e E-mail) */}
         <div className="bg-white rounded-2xl border border-[#25D366]/60 p-3.5 sm:p-4 flex items-center gap-3 text-left shadow-xs">
-          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
-            <Mail className="w-5 h-5 text-emerald-600" />
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-100 text-[#25D366] flex items-center justify-center shrink-0">
+            <MessageCircle className="w-5 h-5 text-[#25D366]" />
           </div>
-          <p className="text-xs sm:text-[13px] font-semibold text-neutral-700 leading-snug">
-            Após a compra, você recebe acesso ao Material diretamente no seu E-mail
+          <p className="text-xs sm:text-[13.5px] font-semibold text-neutral-800 leading-snug">
+            Após a compra, você recebe acesso ao material diretamente no seu{' '}
+            <strong className="font-black text-[#25D366]">WhatsApp</strong> e no seu e-mail.
           </p>
         </div>
       </div>

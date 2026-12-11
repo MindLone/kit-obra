@@ -1,7 +1,7 @@
 import React from 'react';
-import { HardHat, CheckCircle2 } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 import { APP_CONFIG } from '../config/appConfig';
-import { VturbVideoPlayer } from './VturbVideoPlayer';
+import { PlayrateVideoPlayer } from './PlayrateVideoPlayer';
 
 interface HeroProps {
   onStartCalculation: () => void;
@@ -9,13 +9,8 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onStartCalculation }) => {
   return (
-    <section className="bg-white border-b border-neutral-200 pt-5 pb-7 sm:pt-8 sm:pb-12 px-3 sm:px-4">
+    <section className="bg-white border-b border-neutral-200 pt-7 pb-7 sm:pt-10 sm:pb-12 px-3 sm:px-4">
       <div className="max-w-3xl mx-auto text-center">
-        {/* Badge do Público-Alvo Solicitado */}
-        <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300 text-xs sm:text-sm font-bold tracking-wide uppercase mb-3">
-          <HardHat className="w-4 h-4 text-amber-700 shrink-0" />
-          <span>{APP_CONFIG.demoNoticeBadge}</span>
-        </div>
 
         {/* Título Principal em Caixa Alta com Marca-Texto Amarelo em MÃO DE OBRA */}
         <h1 className="text-3xl min-[360px]:text-[34px] min-[400px]:text-4xl sm:text-5xl lg:text-6xl font-black text-neutral-950 tracking-tight uppercase leading-[1.12] mb-3.5">
@@ -29,18 +24,19 @@ export const Hero: React.FC<HeroProps> = ({ onStartCalculation }) => {
         </h1>
 
         {/* Subtítulo Conforme Solicitado */}
-        <p className="text-sm min-[380px]:text-base sm:text-xl font-bold text-neutral-700 max-w-xl mx-auto mb-2 leading-snug">
-          {APP_CONFIG.heroSubtitle}
+        <p className="text-base min-[380px]:text-[17px] sm:text-xl font-bold text-neutral-800 max-w-xl mx-auto mb-2 leading-snug sm:leading-relaxed antialiased">
+          Consulte uma tabela pronta com preços de serviços de obra e reforma para passar{' '}
+          <strong className="font-black text-neutral-950">orçamentos justos sem medo de errar.</strong>
         </p>
 
-        {/* VÍDEO VERTICAL 9:16 LOGO ABAIXO DO SUBTÍTULO (OTIMIZADO PARA VTURB NO CELULAR) */}
-        <VturbVideoPlayer onVideoClick={onStartCalculation} />
+        {/* VÍDEO VERTICAL VSL PLAYRATE 9:16 LOGO ABAIXO DO SUBTÍTULO */}
+        <PlayrateVideoPlayer />
 
-        {/* CTA Principal Full-Width no Celular */}
-        <div className="w-full max-w-md mx-auto mb-3">
+        {/* CTA Principal Full-Width alinhado com o vídeo */}
+        <div className="w-full max-w-[360px] min-[400px]:max-w-[400px] sm:max-w-[440px] md:max-w-[460px] mx-auto mb-3 px-2 sm:px-0">
           <button
             onClick={onStartCalculation}
-            className="w-full min-h-[56px] py-3.5 px-4 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white font-black text-base sm:text-lg tracking-wide rounded-xl shadow-md transition-all flex items-center justify-center gap-2.5 cursor-pointer touch-manipulation uppercase"
+            className="w-full min-h-[58px] py-4 px-4 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white font-black text-base sm:text-lg tracking-wide rounded-xl sm:rounded-2xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2.5 cursor-pointer touch-manipulation uppercase transform active:scale-[0.99]"
           >
             <span className="text-xl sm:text-2xl select-none leading-none inline-block animate-pulse" role="img" aria-label="apontando">👉</span>
             <span>{APP_CONFIG.heroCta}</span>

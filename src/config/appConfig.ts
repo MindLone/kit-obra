@@ -10,7 +10,7 @@ export const APP_CONFIG = {
   
   // Hero / Cabeçalho Principal
   heroTitle: "SAIBA QUANTO COBRAR PELA SUA MÃO DE OBRA",
-  heroSubtitle: "Consulte valores de referência para os principais serviços de construção e reforma e tenha mais segurança na hora de montar seus preços.",
+  heroSubtitle: "Consulte uma tabela pronta com preços de serviços de obra e reforma para passar orçamentos justos sem medo de errar.",
   heroExplanation: "Escolha o serviço, informe a quantidade e veja uma faixa de preço de referência.",
   heroCta: "QUERO A TABELA DE PREÇOS!",
 
@@ -30,9 +30,9 @@ export const APP_CONFIG = {
   },
 
   // Contato WhatsApp (Configure o número abaixo, somente dígitos com DDI e DDD)
-  whatsappNumber: "5511999999999", // Altere aqui o número oficial
+  whatsappNumber: "5561982110174",
   whatsappContactLabel: "Falar pelo WhatsApp",
-  whatsappDefaultMsg: "Olá! Vim pelo site Quanto Cobrar na Obra e gostaria de tirar uma dúvida.",
+  whatsappDefaultMsg: "Olá! Vi a Tabela de Preços para profissionais de reforma e gostaria de saber mais. Pode me explicar como funciona? 🙂",
 
   // Bloco de Venda do Produto Digital
   sales: {

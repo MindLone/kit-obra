@@ -1,7 +1,5 @@
 import React from 'react';
-import { FileText, Calculator, Check, Gift } from 'lucide-react';
-import orcamentoImg from '../assets/images/orcamento_pronto_mockup_1790647760597.jpg';
-import checklistImg from '../assets/images/checklist_obra_mockup_1790647773165.jpg';
+import { FileText, Calculator, Check } from 'lucide-react';
 
 export const WhatYouGet: React.FC = () => {
   return (
@@ -89,66 +87,128 @@ export const WhatYouGet: React.FC = () => {
       </div>
 
       {/* =========================================
-          SEÇÃO DOS BÔNUS (+ 2 BÔNUS GRÁTIS)
+          SEÇÃO DOS 4 BÔNUS EXCLUSIVOS (ESTÁTICA, LINEAR)
       ========================================= */}
-      <div className="pt-2">
-        <div className="text-center mb-5">
-          <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-amber-500 text-neutral-950 font-black text-xs sm:text-sm uppercase rounded-full shadow-xs tracking-wider">
-            <Gift className="w-4 h-4" />
-            + 2 BÔNUS GRÁTIS
+      <div className="pt-4 sm:pt-6">
+        {/* Título da Seção Centralizado com Destaque */}
+        <div className="text-center mb-6">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-amber-500 text-neutral-950 font-black text-sm sm:text-base uppercase rounded-full shadow-xs tracking-wider">
+            <span>🎁</span>
+            <span>+ 4 BÔNUS EXCLUSIVOS</span>
           </span>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {/* BÔNUS 1: MODELO DE ORÇAMENTO PRONTO */}
-          <div className="bg-white rounded-2xl border-2 border-neutral-200/90 shadow-sm overflow-hidden flex flex-col">
-            {/* Imagem do produto acima do título */}
-            <div className="w-full h-40 sm:h-44 bg-neutral-100 overflow-hidden">
-              <img
-                src={orcamentoImg}
-                alt="Modelo de Orçamento Pronto para obra"
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-            </div>
-            <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
-              <div>
-                <span className="text-xs font-bold uppercase text-amber-800 bg-amber-50 px-2.5 py-1 rounded border border-amber-200 mb-2 inline-block">
+        {/* Grid: 2x2 no celular (grid-cols-2), 4 lado a lado no desktop (lg:grid-cols-4) */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
+          {/* Card 1: Modelo de Orçamento Pronto */}
+          <div className="bg-white rounded-2xl border border-neutral-200/90 shadow-xs p-2.5 sm:p-4 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div className="w-full h-24 min-[360px]:h-28 sm:h-36 rounded-xl mb-2 sm:mb-2.5 bg-neutral-50/80 border border-neutral-100 flex items-center justify-center p-1 sm:p-2 overflow-hidden">
+                <img
+                  src="/assets/aistudio/01_69dbd73b.png"
+                  alt="Bônus 01 - Modelo de Orçamento Pronto"
+                  className="max-w-full max-h-full object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div className="flex items-center gap-1.5 mb-1 flex-wrap">
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200 inline-block">
                   Bônus 01
                 </span>
-                <h4 className="text-base sm:text-lg font-black text-neutral-950 leading-snug">
-                  Modelo de Orçamento Pronto
-                </h4>
-                <p className="text-sm sm:text-base text-neutral-700 font-medium mt-1.5">
-                  Preencha e passe o orçamento para o cliente.
-                </p>
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-[#16a34a] bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 tracking-wide inline-block">
+                  GRÁTIS
+                </span>
               </div>
+              <h4 className="text-xs min-[360px]:text-[13px] sm:text-base font-black text-neutral-950 leading-snug mb-1">
+                Modelo de Orçamento Pronto
+              </h4>
+              <p className="text-[11px] sm:text-[13px] text-neutral-600 font-medium leading-tight sm:leading-relaxed">
+                Preencha e passe o orçamento para o cliente com visual profissional.
+              </p>
             </div>
           </div>
 
-          {/* BÔNUS 2: CHECKLIST ANTES DE PASSAR O PREÇO */}
-          <div className="bg-white rounded-2xl border-2 border-neutral-200/90 shadow-sm overflow-hidden flex flex-col">
-            {/* Imagem do produto acima do título */}
-            <div className="w-full h-40 sm:h-44 bg-neutral-100 overflow-hidden">
-              <img
-                src={checklistImg}
-                alt="Checklist antes de passar o preço para obra"
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-            </div>
-            <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
-              <div>
-                <span className="text-xs font-bold uppercase text-amber-800 bg-amber-50 px-2.5 py-1 rounded border border-amber-200 mb-2 inline-block">
+          {/* Card 2: Checklist Antes do Preço */}
+          <div className="bg-white rounded-2xl border border-neutral-200/90 shadow-xs p-2.5 sm:p-4 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div className="w-full h-24 min-[360px]:h-28 sm:h-36 rounded-xl mb-2 sm:mb-2.5 bg-neutral-50/80 border border-neutral-100 flex items-center justify-center p-1 sm:p-2 overflow-hidden">
+                <img
+                  src="/assets/aistudio/02_afdd4062.png"
+                  alt="Bônus 02 - Checklist Antes do Preço"
+                  className="max-w-full max-h-full object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div className="flex items-center gap-1.5 mb-1 flex-wrap">
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200 inline-block">
                   Bônus 02
                 </span>
-                <h4 className="text-base sm:text-lg font-black text-neutral-950 leading-snug">
-                  Checklist Antes de Passar o Preço
-                </h4>
-                <p className="text-sm sm:text-base text-neutral-700 font-medium mt-1.5">
-                  Confira o que considerar antes de cobrar.
-                </p>
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-[#16a34a] bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 tracking-wide inline-block">
+                  GRÁTIS
+                </span>
               </div>
+              <h4 className="text-xs min-[360px]:text-[13px] sm:text-base font-black text-neutral-950 leading-snug mb-1">
+                Checklist Antes do Preço
+              </h4>
+              <p className="text-[11px] sm:text-[13px] text-neutral-600 font-medium leading-tight sm:leading-relaxed">
+                Confira o que considerar antes de cobrar e evite deixar custos importantes de fora.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 3: Contrato Simples Anti-Calote (Imagem 03 reduzida propositalmente com margens) */}
+          <div className="bg-white rounded-2xl border border-neutral-200/90 shadow-xs p-2.5 sm:p-4 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div className="w-full h-24 min-[360px]:h-28 sm:h-36 rounded-xl mb-2 sm:mb-2.5 bg-neutral-50/80 border border-neutral-100 flex items-center justify-center p-1.5 sm:p-2 overflow-hidden">
+                <img
+                  src="/assets/aistudio/03_420e8604.png"
+                  alt="Bônus 03 - Contrato Simples Anti-Calote"
+                  className="max-w-full max-h-full object-contain scale-[0.82] sm:scale-[0.84] origin-center"
+                  loading="lazy"
+                />
+              </div>
+              <div className="flex items-center gap-1.5 mb-1 flex-wrap">
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200 inline-block">
+                  Bônus 03
+                </span>
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-[#16a34a] bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 tracking-wide inline-block">
+                  GRÁTIS
+                </span>
+              </div>
+              <h4 className="text-xs min-[360px]:text-[13px] sm:text-base font-black text-neutral-950 leading-snug mb-1">
+                Contrato Simples Anti-Calote
+              </h4>
+              <p className="text-[11px] sm:text-[13px] text-neutral-600 font-medium leading-tight sm:leading-relaxed">
+                Registre os combinados antes de começar a obra e tenha mais segurança na hora de receber pelo serviço.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 4: Recibos e Serviços Extras */}
+          <div className="bg-white rounded-2xl border border-neutral-200/90 shadow-xs p-2.5 sm:p-4 flex flex-col justify-between overflow-hidden">
+            <div>
+              <div className="w-full h-24 min-[360px]:h-28 sm:h-36 rounded-xl mb-2 sm:mb-2.5 bg-neutral-50/80 border border-neutral-100 flex items-center justify-center p-1 sm:p-2 overflow-hidden">
+                <img
+                  src="/assets/aistudio/04_04f6c511.png"
+                  alt="Bônus 04 - Recibos e Serviços Extras"
+                  className="max-w-full max-h-full object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div className="flex items-center gap-1.5 mb-1 flex-wrap">
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200 inline-block">
+                  Bônus 04
+                </span>
+                <span className="text-[9px] min-[360px]:text-[10px] font-black uppercase text-[#16a34a] bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 tracking-wide inline-block">
+                  GRÁTIS
+                </span>
+              </div>
+              <h4 className="text-xs min-[360px]:text-[13px] sm:text-base font-black text-neutral-950 leading-snug mb-1">
+                Recibos e Serviços Extras
+              </h4>
+              <p className="text-[11px] sm:text-[13px] text-neutral-600 font-medium leading-tight sm:leading-relaxed">
+                Comprove pagamentos e cobre por mudanças que o cliente pedir.
+              </p>
             </div>
           </div>
         </div>

@@ -5,6 +5,7 @@ import { WhatYouGet } from './components/WhatYouGet';
 import { ProblemSolution } from './components/ProblemSolution';
 import { Faq } from './components/Faq';
 import { SalesBlock } from './components/SalesBlock';
+import { ReviewsCarousel } from './components/ReviewsCarousel';
 import { Footer } from './components/Footer';
 import { SalesNotification } from './components/SalesNotification';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -35,7 +36,7 @@ export default function App() {
         <Hero onStartCalculation={handleHeroScrollToNext} />
 
         <div className="max-w-3xl mx-auto px-3 sm:px-4 py-6 sm:py-10 space-y-6 sm:space-y-8">
-          {/* O QUE VOCÊ VAI RECEBER (Enxuto, gostoso de ler e direto + 2 Bônus) */}
+          {/* O QUE VOCÊ VAI RECEBER (+ 4 Bônus Exclusivos estáticos) */}
           <WhatYouGet />
 
           {/* NOVA SEÇÃO DE COPY (O Problema NÃO é o Seu Trabalho... / Respira.) */}
@@ -43,6 +44,9 @@ export default function App() {
 
           {/* Bloco Oficial de Venda com Preço e Checkout (Obra Sem Mistério - R$ 9,90) */}
           <SalesBlock />
+
+          {/* Avaliações e Provas de Clientes no WhatsApp */}
+          <ReviewsCarousel />
 
           {/* FAQ (Abaixo do preço - com letras grandes e leitura fácil) */}
           <Faq />
