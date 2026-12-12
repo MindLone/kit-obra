@@ -154,7 +154,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type })
               </p>
               <p className="font-semibold text-neutral-900">
                 E-mail: bibliotecasaudebs@gmail.com<br />
-                WhatsApp Suporte: +55 (61) 98211-0174
+                WhatsApp Suporte: +55 (61) 99399-3014
               </p>
             </>
           )}

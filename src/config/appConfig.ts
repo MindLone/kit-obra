@@ -30,9 +30,9 @@ export const APP_CONFIG = {
   },
 
   // Contato WhatsApp (Configure o número abaixo, somente dígitos com DDI e DDD)
-  whatsappNumber: "5561982110174",
+  whatsappNumber: "5561993993014",
   whatsappContactLabel: "Falar pelo WhatsApp",
-  whatsappDefaultMsg: "Olá! Vi a Tabela de Preços para profissionais de reforma e gostaria de saber mais. Pode me explicar como funciona? 🙂",
+  whatsappDefaultMsg: "Olá! Vi o KIT OBRA 2026 e gostaria de conhecer melhor a plataforma. Pode me explicar como funciona?",
 
   // Bloco de Venda do Produto Digital
   sales: {

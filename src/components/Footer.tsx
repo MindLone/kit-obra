@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = () => {
   const [modalType, setModalType] = useState<'privacy' | 'terms' | null>(null);
 
   const whatsappUrl =
-    'https://wa.me/5561982110174?text=Ol%C3%A1%21%20Vi%20a%20Tabela%20de%20Pre%C3%A7os%20para%20profissionais%20de%20reforma%20e%20gostaria%20de%20saber%20mais.%20Pode%20me%20explicar%20como%20funciona%3F%20%F0%9F%99%82';
+    'https://wa.me/5561993993014?text=Ol%C3%A1%21%20Vi%20o%20KIT%20OBRA%202026%20e%20gostaria%20de%20conhecer%20melhor%20a%20plataforma.%20Pode%20me%20explicar%20como%20funciona%3F';
 
   return (
     <footer className="bg-white border-t border-neutral-200 mt-8 text-neutral-700">
